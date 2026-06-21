@@ -21,23 +21,7 @@ void main() {
     if (element is BatteryPowered) {
       (element as BatteryPowered).showBattery();
     }
-  }
+  }       
   print('All devices processed');
-
-  Smartlamp lamp = Smartlamp('Test Lamp', 75);
- print('Before: ${lamp.brightness}');
- lamp.increase();
- print('After increase: ${lamp.brightness}');
- lamp.decrease();
- print('After decrease: ${lamp.brightness}'); 
- lamp.increase();
- lamp.increase();
- lamp.increase();
-  for(int i = 0;i <= 150;i++){
-  lamp.increase();
-  
- }
- 
- print("In the end ${lamp.brightness}");
-
+       
 }
