@@ -1,3 +1,5 @@
+import 'dart:developer';
+
 mixin BatteryPowered {
   int batteryLevel = 100;
   void showBattery() {

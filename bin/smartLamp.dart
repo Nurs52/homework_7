@@ -27,7 +27,7 @@ class Smartlamp extends Device with BatteryPowered implements Adjustable {
   @override
   decrease() {
     brightness -= 10;
-    min(100, 0);
+    brightness = max(brightness, 0);
   }
 
   @override
